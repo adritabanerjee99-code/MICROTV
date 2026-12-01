@@ -1,3 +1,4 @@
+
 import com.lagradost.cloudstream3.gradle.CloudstreamExtension
 import com.android.build.gradle.BaseExtension
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
@@ -64,22 +65,21 @@ subprojects {
                     "-Xno-receiver-assertions"
                 )
             }
-        }
-    }
+        
 
     dependencies {
-        val apk by configurations
+        val cloudstream by configurations
         val implementation by configurations
 
         // Stubs for all Cloudstream classes
-        apk("com.lagradost:cloudstream3:pre-release")
+        cloudstream("com.lagradost:cloudstream3:pre-release")
 
-        // These dependencies can include any of those which are added by the app,
-        // but you don't need to include any of them if you don't need them,
-        // especially the ones marked as "already included"
-        implementation(kotlin("stdlib")) // already included
-        implementation("com.github.Blatzar:NiceHttp:0.4.11") // HTTP client
-        implementation("org.jsoup:jsoup:1.18.3") // HTML parser
+        // these dependencies can include any of those which are added by the app,
+        // but you dont need to include any of them if you dont need them
+        // https://github.com/recloudstream/cloudstream/blob/master/app/build.gradle
+        implementation(kotlin("stdlib")) // adds standard kotlin features, like listOf, mapOf etc
+        implementation("com.github.Blatzar:NiceHttp:0.4.11") // http library
+        implementation("org.jsoup:jsoup:1.13.1") // html parser
     }
 }
 
