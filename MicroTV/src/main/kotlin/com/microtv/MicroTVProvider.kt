@@ -9,7 +9,7 @@ import org.jsoup.nodes.Element
 import java.net.URLEncoder
 
 class MicroTVProvider : MainAPI() {
-    override var mainUrl = "https://microtv.li"
+    override var mainUrl = "https://microtv.cv"
     override var name = "MicroTV"
     override val hasMainPage = true
     override var lang = "hi"
