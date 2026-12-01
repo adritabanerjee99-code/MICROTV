@@ -139,7 +139,7 @@ class MicroTVProvider : MainAPI() {
                                 url = location
                             ) {
                                 this.referer = dlUrl
-                                this.quality = Qualities.P720.value
+                                this.quality = Qualities.P1080.value
                             }
                         )
                         found = true
@@ -154,7 +154,7 @@ class MicroTVProvider : MainAPI() {
                                     url = redirectMatch
                                 ) {
                                     this.referer = dlUrl
-                                    this.quality = Qualities.P720.value
+                                    this.quality = Qualities.P1080.value
                                 }
                             )
                             found = true
