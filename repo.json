@@ -1,0 +1,8 @@
+{
+    "name": "MicroTV Repository",
+    "description": "Custom MicroTV Cloudstream extension",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/adritabanerjee99-code/MICROTV/builds/plugins.json"
+    ]
+}

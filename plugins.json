@@ -1,0 +1,22 @@
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=microtv.li&sz=%size%",
+        "fileHash": "sha256-1809ad42640f47c485f11daca389611761acf9056f85a9cf2540d9a188a34a3c",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/adritabanerjee99-code/MICROTV",
+        "fileSize": 16463,
+        "status": 1,
+        "authors": [
+            "adritabanerjee99-code"
+        ],
+        "tvTypes": [
+            "TvSeries",
+            "Movie"
+        ],
+        "version": 4,
+        "internalName": "MicroTV",
+        "description": "MicroTV Cloudstream extension",
+        "url": "https://raw.githubusercontent.com/adritabanerjee99-code/MICROTV/builds/MicroTV.cs3",
+        "name": "MicroTV"
+    }
+]
