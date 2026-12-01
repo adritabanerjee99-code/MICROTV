@@ -82,5 +82,5 @@ subprojects {
         implementation("org.jsoup:jsoup:1.13.1") // html parser
     }
 }
-
+}
 
