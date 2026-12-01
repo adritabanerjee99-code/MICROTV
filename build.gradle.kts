@@ -65,6 +65,7 @@ subprojects {
                     "-Xno-receiver-assertions"
                 )
             }
+      }
         
 
     dependencies {
